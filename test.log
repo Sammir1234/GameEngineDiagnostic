@@ -1,0 +1,8 @@
+2026-11-22 10:00:01 [INFO] Application started
+2026-11-22 10:00:02 [INFO] Loading resources...
+2026-11-22 10:00:03 [ERROR] Failed to compile shader: syntax error
+2026-11-22 10:00:04 [WARNING] Texture file not found: texture.png
+2026-11-22 10:00:05 [INFO] Rendering frame 1
+2026-11-22 10:00:06 [ERROR] Runtime exception: null pointer
+2026-11-22 10:00:07 [WARNING] Config setting deprecated: old_param
+2026-11-22 10:00:08 [INFO] No errors found in this frame
